@@ -1,0 +1,25 @@
+group,n_strands,generator_system,depth,shell_count,cumulative_state_count,successive_shell_ratio,log_successive_shell_ratio,growth_entropy_used,growth_entropy_method
+B3,3,artin,0,1,1,,,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,1,4,5,4,1.38629436112,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,2,12,17,3,1.09861228867,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,3,30,47,2.5,0.916290731874,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,4,68,115,2.26666666667,0.818310323514,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,5,148,263,2.17647058824,0.777704568588,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,6,314,577,2.12162162162,0.752180712144,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,7,656,1233,2.08917197452,0.736767803036,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,8,1356,2589,2.06707317073,0.726133679556,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,9,2782,5371,2.05162241888,0.718630903983,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,10,5676,11047,2.04025880661,0.713076665797,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,11,11532,22579,2.03171247357,0.708879020478,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,12,23354,45933,2.02514741589,0.705642495877,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,13,47176,93109,2.02003939368,0.703117013045,0.69314718056,exact B3 Artin spherical growth rate
+B3,3,artin,14,95108,188217,2.01602509751,0.701127799292,0.69314718056,exact B3 Artin spherical growth rate
+B4,4,artin,0,1,1,,,1.14398472345,"finite-size OLS, levels 5-8"
+B4,4,artin,1,6,7,6,1.79175946923,1.14398472345,"finite-size OLS, levels 5-8"
+B4,4,artin,2,26,33,4.33333333333,1.46633706879,1.14398472345,"finite-size OLS, levels 5-8"
+B4,4,artin,3,98,131,3.76923076923,1.32687094065,1.14398472345,"finite-size OLS, levels 5-8"
+B4,4,artin,4,338,469,3.44897959184,1.23807841681,1.14398472345,"finite-size OLS, levels 5-8"
+B4,4,artin,5,1110,1579,3.28402366864,1.18906939882,1.14398472345,"finite-size OLS, levels 5-8"
+B4,4,artin,6,3542,5121,3.19099099099,1.16033152404,1.14398472345,"finite-size OLS, levels 5-8"
+B4,4,artin,7,11098,16219,3.1332580463,1.14207337254,1.14398472345,"finite-size OLS, levels 5-8"
+B4,4,artin,8,34362,50581,3.0962335556,1.13018639074,1.14398472345,"finite-size OLS, levels 5-8"

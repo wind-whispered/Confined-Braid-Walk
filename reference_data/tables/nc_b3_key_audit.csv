@@ -1,0 +1,3 @@
+generator_system,cap,states_checked,transitions_checked,max_free_image_length,status
+artin,8,2589,4932,175,pass
+bkl,7,2929,7602,113,pass

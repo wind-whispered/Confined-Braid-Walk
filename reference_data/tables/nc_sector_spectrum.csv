@@ -1,0 +1,11 @@
+sector,parent_level,block_depth,eigen_rank,eigenvalue,multiplicity
+radial,-1,4,0,0.57960697583,1
+radial,-1,4,1,0.735623602553,1
+radial,-1,4,2,0.937842648206,1
+radial,-1,4,3,1,1
+angular,0,3,0,0.590104724883,2
+angular,0,3,1,0.825961993845,2
+angular,0,3,2,0.985982098997,2
+angular,1,2,0,0.628266899648,3
+angular,1,2,1,0.973098978836,3
+angular,2,1,0,0.9,18
