@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "Confined-Braid-Walk"
+repository-code: "https://github.com/wind-whispered/Confined-Braid-Walk"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Cai
+    given-names: Yuhao
+  - family-names: Li
+    given-names: Zhenzhang
+preferred-citation:
+  type: article
+  title: "Coarse complexity hides long-lived memory in confined non-commutative random walks"
+  authors:
+    - family-names: Cai
+      given-names: Yuhao
+    - family-names: Li
+      given-names: Zhenzhang
+  year: 2026
+  status: submitted
