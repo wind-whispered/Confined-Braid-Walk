@@ -1,0 +1,28 @@
+{
+  "analysis_type": "exact theory, exact finite-state spectra and seeded computational experiments; no new physical experiment",
+  "claim_scope": "finite spherically symmetric trees and finite B3/B4 Cayley-ball walks; Artin/BKL generators and two reversible cap rules",
+  "physical_experiment_required_for_current_claims": false,
+  "monte_carlo_seed_usage": "each pre-specified scenario uses explicit seeds 20260803-20260810",
+  "monte_carlo_scenarios": 4,
+  "monte_carlo_total_trajectories": 256000,
+  "disordered_profile_seed": 20260821,
+  "disordered_profile_count": 32,
+  "nc_critical_gap_exponent_mean": -1.9826606990150775,
+  "nc_critical_gap_exponent_range": [
+    -1.9894254673327625,
+    -1.975019535386935
+  ],
+  "nc_outward_log_gap_slope_mean": -0.4483367589406456,
+  "nc_monte_carlo_max_abs_z": 1.89455716718595,
+  "nc_disordered_hardy_product_range": [
+    0.4177691454339829,
+    0.9995625888150023
+  ],
+  "nc_braid_max_shell_to_full_timescale_ratio": 247.27574592538969,
+  "nc_braid_robustness_min_shell_to_full_ratio": 2.0534473852395023,
+  "nc_braid_robustness_max_shell_to_full_ratio": 129.09840285057928,
+  "nc_braid_min_slow_shell_fraction": 1.473125758868568e-31,
+  "nc_solver_max_relative_gap_difference": 1.244052659675513e-10,
+  "nc_braid_max_eigen_residual": 1.9973144731267942e-10,
+  "nc_braid_max_detailed_balance_error": 8.673617379884035e-19
+}

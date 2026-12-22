@@ -1,0 +1,152 @@
+step,stage,line,level
+8075,2,,-1
+8076,2,,-1
+8077,1,[8077] back to stage 1,0
+8078,2,"[8078] stage 2 entered, option 1 selected",2
+8079,2,,-1
+8080,2,,-1
+8081,3,"[8081] stage 3 entered, option 2 selected",3
+8082,2,[8082] back to stage 2,0
+8083,2,,-1
+8084,3,"[8084] stage 3 entered, option 2 selected",3
+8085,3,,-1
+8086,3,,-1
+8087,3,,-1
+8088,4,"[8088] stage 4 entered, option 2 selected",4
+8089,4,,-1
+8090,4,,-1
+8091,4,,-1
+8092,4,,-1
+8093,3,[8093] back to stage 3,0
+8094,2,[8094] back to stage 2,0
+8095,3,"[8095] stage 3 entered, option 2 selected",3
+8096,4,"[8096] stage 4 entered, option 1 selected",4
+8097,4,,-1
+8098,4,,-1
+8099,3,[8099] back to stage 3,0
+8100,3,,-1
+8101,2,[8101] back to stage 2,0
+8102,2,,-1
+8103,2,,-1
+8104,2,,-1
+8105,1,[8105] back to stage 1,0
+8106,2,"[8106] stage 2 entered, option 1 selected",2
+8107,2,,-1
+8108,2,,-1
+8109,2,,-1
+8110,1,[8110] back to stage 1,0
+8111,1,,-1
+8112,1,,-1
+8113,1,,-1
+8114,1,,-1
+8115,0,"[8115] back to stage 0, track released",0
+8116,0,,-1
+8117,1,"[8117] stage 1 entered, track A selected",1
+8118,1,,-1
+8119,1,,-1
+8120,0,"[8120] back to stage 0, track released",0
+8121,1,"[8121] stage 1 entered, track C selected",1
+8122,2,"[8122] stage 2 entered, option 2 selected",2
+8123,2,,-1
+8124,2,,-1
+8125,3,"[8125] stage 3 entered, option 1 selected",3
+8126,4,"[8126] stage 4 entered, option 1 selected",4
+8127,3,[8127] back to stage 3,0
+8128,3,,-1
+8129,3,,-1
+8130,3,,-1
+8131,4,"[8131] stage 4 entered, option 1 selected",4
+8132,3,[8132] back to stage 3,0
+8133,3,,-1
+8134,3,,-1
+8135,3,,-1
+8136,2,[8136] back to stage 2,0
+8137,3,"[8137] stage 3 entered, option 2 selected",3
+8138,3,,-1
+8139,3,,-1
+8140,3,,-1
+8141,3,,-1
+8142,3,,-1
+8143,3,,-1
+8144,3,,-1
+8145,3,,-1
+8146,3,,-1
+8147,3,,-1
+8148,2,[8148] back to stage 2,0
+8149,2,,-1
+8150,2,,-1
+8151,3,"[8151] stage 3 entered, option 2 selected",3
+8152,2,[8152] back to stage 2,0
+8153,3,"[8153] stage 3 entered, option 1 selected",3
+8154,3,,-1
+8155,3,,-1
+8156,3,,-1
+8157,3,,-1
+8158,3,,-1
+8159,3,,-1
+8160,3,,-1
+8161,3,,-1
+8162,2,[8162] back to stage 2,0
+8163,2,,-1
+8164,2,,-1
+8165,3,"[8165] stage 3 entered, option 1 selected",3
+8166,2,[8166] back to stage 2,0
+8167,3,"[8167] stage 3 entered, option 1 selected",3
+8168,3,,-1
+8169,2,[8169] back to stage 2,0
+8170,2,,-1
+8171,2,,-1
+8172,2,,-1
+8173,2,,-1
+8174,1,[8174] back to stage 1,0
+8175,1,,-1
+8176,2,"[8176] stage 2 entered, option 2 selected",2
+8177,3,"[8177] stage 3 entered, option 1 selected",3
+8178,3,,-1
+8179,3,,-1
+8180,3,,-1
+8181,3,,-1
+8182,4,"[8182] stage 4 entered, option 1 selected",4
+8183,4,,-1
+8184,4,,-1
+8185,4,,-1
+8186,4,,-1
+8187,4,,-1
+8188,3,[8188] back to stage 3,0
+8189,3,,-1
+8190,3,,-1
+8191,3,,-1
+8192,3,,-1
+8193,3,,-1
+8194,3,,-1
+8195,3,,-1
+8196,3,,-1
+8197,3,,-1
+8198,3,,-1
+8199,3,,-1
+8200,3,,-1
+8201,4,"[8201] stage 4 entered, option 2 selected",4
+8202,4,,-1
+8203,4,,-1
+8204,4,,-1
+8205,4,,-1
+8206,4,,-1
+8207,4,,-1
+8208,4,,-1
+8209,4,,-1
+8210,4,,-1
+8211,4,,-1
+8212,4,,-1
+8213,4,,-1
+8214,3,[8214] back to stage 3,0
+8215,3,,-1
+8216,3,,-1
+8217,3,,-1
+8218,4,"[8218] stage 4 entered, option 2 selected",4
+8219,4,,-1
+8220,4,,-1
+8221,4,,-1
+8222,4,,-1
+8223,4,,-1
+8224,4,,-1
+8225,3,[8225] back to stage 3,0

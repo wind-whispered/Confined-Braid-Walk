@@ -1,0 +1,4 @@
+model,served,answers
+deepseek,deepseek-flash,6398
+gpt,gpt-6.3-astra,6398
+qwen,qwen4-35b-a3b,6398

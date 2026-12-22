@@ -1,0 +1,13 @@
+chain,regime,depth,relaxation_time,span_0.2
+outward-M3,outward,3,59.36831721653418,69
+outward-M4,outward,4,118.60945114892483,138
+outward-M5,outward,5,216.2269329510773,253
+outward-M6,outward,6,371.75142727236346,438
+outward-M7,outward,7,614.3152084467438,727
+outward-M8,outward,8,987.3639643454644,1173
+inward-M3,inward,3,29.487658524946212,30
+inward-M4,inward,4,42.075421934407714,40
+inward-M5,inward,5,54.822272684885036,49
+inward-M6,inward,6,67.29538062353471,55
+inward-M7,inward,7,79.23812327880502,60
+inward-M8,inward,8,90.50979791280872,64

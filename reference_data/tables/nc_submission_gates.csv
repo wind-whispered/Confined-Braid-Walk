@@ -1,0 +1,7 @@
+gate,status,criterion
+G1 exact general theorem,pass,"assumptions, decomposition and Hardy bounds stated and proved"
+G2 heterogeneous-profile robustness,pass,"four periodic profiles plus 32 fixed-seed disordered profiles; all resolved Hardy products in [1/4,1]"
+G3 independent stochastic validation,descriptive pass,"four pre-specified profile/regime scenarios, each with eight independent seeds; times correlated within seed"
+G4 true braid-group quotient,pass,faithful keys; Artin/BKL generators; reflecting/induced-neighbour boundaries; reversible spectra
+G5 sparse-solver sensitivity,pass,gap stability across three ARPACK tolerances with residual and matrix-footprint records
+G6 physical universality,out of scope,not required for the explicitly algebraic/theoretical claim

@@ -1,0 +1,5 @@
+scenario_index,scenario,profile,case,independent_replicates,trajectories_per_replicate,total_trajectories,observation_times,nonzero_variance_times,aggregate_mean_signed_error,aggregate_root_mean_square_error,aggregate_max_abs_z,bonferroni_normal_95_critical,aggregate_within_bonferroni_95,largest_replicate_max_abs_z,replicate_mean_error_min,replicate_mean_error_max
+0,regular | outward,regular,outward,8,8000,64000,25,24,9.83543515024e-05,0.00161571182306,1.79803555472,3.07808807284,True,2.87189711068,-0.00369219980401,0.00897714544771
+1,alternating | critical,alternating,critical,8,8000,64000,25,24,-0.00121499092265,0.00224907135306,1.89455716719,3.07808807284,True,2.84603041011,-0.00681241047145,0.00221534174999
+2,period-3 | inward,period-3,inward,8,8000,64000,25,24,-3.59453255407e-05,0.000976699316428,1.45113254056,3.07808807284,True,2.65618609793,-0.00216508523209,0.00276855770172
+3,period-7 motif | outward,period-7 motif,outward,8,8000,64000,25,24,0.000476444908286,0.00110701786562,1.07836989083,3.07808807284,True,2.26285632446,-0.00536856639013,0.0067567672682

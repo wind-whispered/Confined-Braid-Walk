@@ -1,0 +1,7 @@
+claim,status,evidence,scope
+Haar-Jacobi decomposition for level-dependent spherical trees,proved; explicit-spectrum validation,layered_tree.py; nc_layered_tree_scaling.csv; automated test,finite spherically symmetric trees with symmetric edge proposal
+Three slow-mixing regimes survive bounded branching heterogeneity,proved under periodic uniformly elliptic coefficients; numerically verified,Hardy bounds; four periodic profiles through M=128; 32 fixed-seed disordered profiles,periodic asymptotics plus exact finite-M disordered stress tests; not arbitrary cone-type graphs
+Stationary coarse complexity can hide branch memory,proved and independently sampled,"exact quotient plus four scenarios, each with eight seeded 8,000-trajectory replicates",spherical-tree Markov chains
+Braid relations need not remove non-radial slow modes,exact finite-state computational result,faithful B3/B4 enumeration; Artin/BKL generators; two reversible cap rules,reported finite Cayley balls and Metropolis dynamics; no infinite-radius theorem
+The finite-ball conclusion is numerically solver-stable,tolerance and residual stress test,nc_braid_solver_sensitivity.csv; deterministic sparse/dense regression tests,reported SciPy/ARPACK environment and tested tolerances
+Universal physical knot or filament memory,not claimed,no closure map or physical transition operator is used,requires independent physical study
