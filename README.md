@@ -194,5 +194,4 @@ three models (`l3_raw_*.jsonl`);
 
 ## Citation
 
-Y. Cai and Z. Li, *Coarse complexity hides long-lived memory in confined
-non-commutative random walks* (2026).
+Y. Cai and Z. Li, *Relaxation times of hidden memory from solvable random walks to language-model agents* (2026).
