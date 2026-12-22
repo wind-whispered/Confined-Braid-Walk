@@ -145,7 +145,7 @@ python reproduce.py --mode verify           # compare results/tables with refere
 python reproduce.py --mode figures          # redraw the figures from the reference tables
 ```
 
-Figures need the Arial font; tables do not. Output goes to `results/`.
+Output goes to `results/`.
 
 ## Machine learning models
 
@@ -162,7 +162,7 @@ python make_figures.py --only Fig3,Fig4 --tables-dir learning_full
 ```
 
 `--scale small` fits a CPU. The tables are `l2_*.csv`; the five-seed run at
-`--scale full` (one NVIDIA RTX 3090 Ti) is in `reference_data/learning`, and
+`--scale full` is in `reference_data/learning`, and
 `python make_figures.py --only Fig3,Fig4` redraws both figures from it.
 
 ## LLM agents
