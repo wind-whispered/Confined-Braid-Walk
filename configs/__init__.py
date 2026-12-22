@@ -1,2 +1,0 @@
-"""Project-level configuration package."""
-
