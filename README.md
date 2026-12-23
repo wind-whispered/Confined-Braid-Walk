@@ -131,7 +131,6 @@ moves by itself; the reader holds the clock.
 - **Cut.** On the tree, resistance times stationary mass at each cut, and the
   two-sided Hardy bound that fixes the relaxation time within a factor of four.
 
-[![Playground](playground/preview.gif)](https://wind-whispered.github.io/Confined-Braid-Walk/playground/)
 
 Live at <https://wind-whispered.github.io/Confined-Braid-Walk/playground/>, or
 open `playground/index.html` in a browser.
